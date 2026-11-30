@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Practice6Module" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#F8F5FC</item>
+        <item name="android:navigationBarColor">#F8F5FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

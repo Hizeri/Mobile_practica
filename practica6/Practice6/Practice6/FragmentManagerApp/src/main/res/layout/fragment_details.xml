@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp" android:background="#F8F5FC">
+    <Button android:id="@+id/backToList" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="← К списку" android:textAllCaps="false" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="22dp" android:text="Выбранная страна"
+        android:textSize="15sp" android:textColor="#61596C" />
+    <TextView android:id="@+id/countryTitle" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:textSize="28sp" android:textStyle="bold" android:textColor="#30263D" />
+    <TextView android:id="@+id/countryDescription" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="16dp"
+        android:textSize="17sp" android:textColor="#4C4558" />
+</LinearLayout>

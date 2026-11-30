@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F8F5FC">
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragment_container_view"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/activityResult"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="20dp" android:text="Результат для Activity появится здесь"
+        android:textSize="15sp" android:textColor="#6750A4" />
+</LinearLayout>

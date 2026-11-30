@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp" android:background="#F8F5FC">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Fragment Result API" android:textStyle="bold"
+        android:textSize="23sp" android:textColor="#30263D" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="Введи сообщение для передачи между фрагментами"
+        android:textSize="15sp" android:textColor="#61596C" />
+    <EditText android:id="@+id/editTextInfo" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="18dp"
+        android:hint="Введите текст" android:inputType="textCapSentences"
+        android:singleLine="true" />
+    <Button android:id="@+id/buttonOpenBottomSheet"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:text="Показать Bottom Sheet"
+        android:textAllCaps="false" />
+    <Button android:id="@+id/buttonSendActivity"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Передать в Activity"
+        android:textAllCaps="false" />
+</LinearLayout>

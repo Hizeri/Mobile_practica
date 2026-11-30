@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp"
+    android:background="#F8F5FC">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text=" Fragment" android:textSize="23sp"
+        android:textStyle="bold" android:textColor="#30263D" />
+    <TextView android:id="@+id/studentNumber"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:textSize="17sp"
+        android:textColor="#6750A4" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:text="Список дел"
+        android:textColor="#30263D" android:textStyle="bold" android:textSize="19sp" />
+    <TextView android:id="@+id/todoSummary"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:layout_marginBottom="12dp"
+        android:textColor="#61596C" android:textSize="14sp" />
+    <ListView android:id="@+id/todoList"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:dividerHeight="8dp"
+        android:divider="@android:color/transparent" />
+</LinearLayout>

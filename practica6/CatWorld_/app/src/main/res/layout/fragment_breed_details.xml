@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Страница подробной информации о породе. -->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF8FC"
+    android:fillViewport="true">
+
+    <!-- Содержимое страницы. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Кнопка возвращения. -->
+        <Button
+            android:id="@+id/detailsBackButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Назад"
+            android:textAllCaps="false"
+            android:backgroundTint="#6750A4"
+            android:textColor="#FFFFFF" />
+
+        <!-- Контейнер для закругления фотографии. -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#FAF8FC">
+
+            <!-- Фотография выбранной породы. -->
+            <ImageView
+                android:id="@+id/detailsBreedImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="Фотография кошки" />
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Название породы. -->
+        <TextView
+            android:id="@+id/detailsBreedName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#302A3A"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- Заголовок описания. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="О породе"
+            android:textColor="#302A3A"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Полное описание породы. -->
+        <TextView
+            android:id="@+id/detailsBreedDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:lineSpacingExtra="5dp"
+            android:textColor="#55505E"
+            android:textSize="16sp" />
+
+        <!-- Добавление породы в избранное. -->
+        <Button
+            android:id="@+id/detailsAddFavorite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#6750A4"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:text="Добавить в избранное" />
+
+        <!-- Удаление породы из избранного. -->
+        <Button
+            android:id="@+id/detailsRemoveFavorite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#EDE7F6"
+            android:textColor="#6750A4"
+            android:textAllCaps="false"
+            android:text="Удалить из избранного" />
+
+        <!-- Результат операции с избранным. -->
+        <TextView
+            android:id="@+id/detailsFavoriteStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:textColor="#6750A4"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</ScrollView>

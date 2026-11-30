@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Разметка каталога пород кошек. -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAF8FC"
+    android:padding="16dp">
+
+    <!-- Название приложения. -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CatWorld"
+        android:textColor="#6750A4"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <!-- Подзаголовок приложения. -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Найдите породу, которая вам подходит"
+        android:textColor="#77717F"
+        android:textSize="14sp" />
+
+    <!-- Контейнер поля поиска. -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="0dp">
+
+        <!-- Поле ввода названия породы. -->
+        <EditText
+            android:id="@+id/breedSearch"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@android:color/transparent"
+            android:hint="Поиск породы..."
+            android:inputType="text"
+            android:imeOptions="actionSearch"
+            android:singleLine="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#302A3A"
+            android:textColorHint="#99919F"
+            android:textSize="15sp" />
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Заголовок списка пород. -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Популярные породы"
+        android:textColor="#302A3A"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Количество пород и сообщения о загрузке. -->
+    <TextView
+        android:id="@+id/emptyBreeds"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp"
+        android:text="Загрузка пород..."
+        android:textColor="#77717F"
+        android:textSize="13sp" />
+
+    <!-- Список карточек пород. -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/breedsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp" />
+
+</LinearLayout>

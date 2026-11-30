@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Разметка фрагмента профиля пользователя. -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAF8FC"
+    android:padding="20dp">
+
+    <!-- Заголовок приложения. -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CatWorld"
+        android:textColor="#6750A4"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <!-- Заголовок страницы. -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Профиль"
+        android:textColor="#302A3A"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Карточка с информацией о пользователе. -->
+    <androidx.cardview.widget.CardView
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Имя или тип пользователя. -->
+            <TextView
+                android:id="@+id/profileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#302A3A"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- Электронная почта пользователя. -->
+            <TextView
+                android:id="@+id/profileEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="#77717F"
+                android:textSize="16sp" />
+
+            <!-- Информация о состоянии авторизации. -->
+            <TextView
+                android:id="@+id/profileStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textColor="#6750A4"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Кнопка выхода или перехода к авторизации. -->
+    <Button
+        android:id="@+id/profileLogoutButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#6750A4"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:text="Выйти из аккаунта" />
+
+</LinearLayout>
